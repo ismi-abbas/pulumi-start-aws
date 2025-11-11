@@ -1,0 +1,10 @@
+name: test-pulu
+description: Testing pulumi
+runtime:
+  name: nodejs
+  options:
+    packagemanager: bun
+config:
+  pulumi:tags:
+    value:
+      pulumi:template: aws-typescript
